@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ArrowUpRight, FileText } from 'lucide-react';
+import logoWhite from '../assets/logo_white.png';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -69,7 +70,7 @@ export default function Navbar() {
           style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px' }}
         >
           <img
-            src="/src/assets/logo_white.png"
+            src={logoWhite}
             alt="Advait Logo"
             style={{
               width: '30px',
