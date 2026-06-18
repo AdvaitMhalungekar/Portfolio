@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { ExternalLink, Search, BookOpen } from 'lucide-react';
+import React, { useState } from "react";
+import { ExternalLink, Search, BookOpen } from "lucide-react";
 
 const Github = ({ size = 20, ...props }) => (
   <svg
@@ -19,103 +19,145 @@ const Github = ({ size = 20, ...props }) => (
 );
 
 export default function Projects() {
-  const [filter, setFilter] = useState('All');
-  const [searchQuery, setSearchQuery] = useState('');
+  const [filter, setFilter] = useState("All");
+  const [searchQuery, setSearchQuery] = useState("");
 
   const projects = [
     {
-      name: 'SkillTrax',
-      description: 'AI-powered learning pathway generator with an integrated AI interviewer conducting custom mock evaluations based on generated skill roadmaps.',
-      technologies: ['LangChain', 'LLaMA', 'Python', 'Flask', 'OpenCV', 'Librosa'],
-      highlights: [
-        'Skill Gap Analysis',
-        'AI Interviewer',
-        'Job description based roadmaps'
+      name: "SkillTrax",
+      description:
+        "AI-powered learning pathway generator with an integrated AI interviewer conducting custom mock evaluations based on generated skill roadmaps.",
+      technologies: [
+        "LangChain",
+        "LLaMA",
+        "Python",
+        "Flask",
+        "OpenCV",
+        "Librosa",
       ],
-      github: 'https://github.com/Purva09Ratnaparkhi/Skilltrax',
-      demo: 'https://huggingface.co/spaces/advait09/SkillTrax',
+      highlights: [
+        "Skill Gap Analysis",
+        "AI Interviewer",
+        "Job description based roadmaps",
+      ],
+      github: "https://github.com/Purva09Ratnaparkhi/Skilltrax",
+      demo: "https://huggingface.co/spaces/advait09/SkillTrax",
       published: true,
-      category: 'Generative AI'
+      category: "Generative AI",
     },
     {
-      name: 'RAGForge',
-      description: ' Production-grade Research Paper Q&A system with 4 extractor PDF pipeline, with quality-gated fallback chain',
-      technologies: ["Python", "LangGraph", "FAISS", "BM25", "FastAPI", "Streamlit", "RAGAS"],
-      highlights: [
-        'Hybrid retrieval (FAISS + BM25 + RRF)',
-        'HyDE query rewriting',
-        'Guardrails and RAGAS evaluation'
+      name: "RAGForge",
+      description:
+        " Production-grade Research Paper Q&A system with 4 extractor PDF pipeline, with quality-gated fallback chain",
+      technologies: [
+        "Python",
+        "LangGraph",
+        "FAISS",
+        "BM25",
+        "FastAPI",
+        "Streamlit",
+        "RAGAS",
       ],
-      github: 'https://github.com/Purva09Ratnaparkhi/RAGForge',
-      demo: 'https://huggingface.co/spaces/Purva09/RAGForge',
+      highlights: [
+        "Hybrid retrieval (FAISS + BM25 + RRF)",
+        "HyDE query rewriting",
+        "Guardrails and RAGAS evaluation",
+      ],
+      github: "https://github.com/Purva09Ratnaparkhi/RAGForge",
+      demo: "https://huggingface.co/spaces/Purva09/RAGForge",
       published: false,
-      category: 'Generative AI'
+      category: "Generative AI",
     },
     {
-      name: 'Keystroke-Based User Verifier',
-      description: 'Keystroke Dynamics based User Verification System using machine learning.',
-      technologies: ['Python', 'Scikit-learn', 'Feature Engineering', 'XGBoost'],
-      highlights: [
-        'Uses XGBoost for multi-class classification',
-        'Key dwell and flight-time extraction',
-        'Real-time Prediction'
+      name: "CritiqueAI",
+      description:
+        "Agentic GitHub PR reviewer that runs parallel specialist agents: security scanner, performance analyst, style checker, and test coverage auditor, producing a structured prioritized review with severity labels and inline fix suggestions.",
+      technologies: [
+        "LangGraph",
+        "LangChain",
+        "Python",
+        "GitHub API",
+        "Pydantic",
+        "AST",
       ],
-      github: 'https://github.com/AdvaitMhalungekar/Keystroke-Rhythm-Based-User-Verifier',
-      demo: 'https://huggingface.co/spaces/advait09/keystroke-based-verifier',
+      highlights: [
+        "Parallel multi-agent fan-out",
+        "AST-based static analysis tooling",
+        "Severity-routed structured critique output",
+      ],
+      github: "https://github.com/Purva09Ratnaparkhi/CritiqueAI",
+      demo: "https://huggingface.co/spaces/advait09/CritiqueAI",
       published: false,
-      category: 'Machine Learning'
+      category: "Agentic AI",
     },
     {
-      name: 'Algorithm Battlefield',
-      description: 'A gamified Flask web application where two players compete by running algorithms from different categories and comparing their performance (execution time and memory usage).',
-      technologies: ['HTML', 'CSS', 'Python', 'Flask', 'Gemini API'],
-      highlights: [
-        '34+ Algorithms across 8 categories.',
-        'Real-time Performance Metrics',
-        'AI-Driven Explainable Performance'
+      name: "Keystroke-Based User Verifier",
+      description:
+        "Keystroke Dynamics based User Verification System using machine learning.",
+      technologies: [
+        "Python",
+        "Scikit-learn",
+        "Feature Engineering",
+        "XGBoost",
       ],
-      github: 'https://github.com/Purva09Ratnaparkhi/Algorithm-battlefield',
-      demo: 'https://huggingface.co/spaces/Purva09/algorithm-battlefield',
+      highlights: [
+        "Uses XGBoost for multi-class classification",
+        "Key dwell and flight-time extraction",
+        "Real-time Prediction",
+      ],
+      github:
+        "https://github.com/AdvaitMhalungekar/Keystroke-Rhythm-Based-User-Verifier",
+      demo: "https://huggingface.co/spaces/advait09/keystroke-based-verifier",
+      published: false,
+      category: "Machine Learning",
+    },
+    {
+      name: "Algorithm Battlefield",
+      description:
+        "A gamified Flask web application where two players compete by running algorithms from different categories and comparing their performance (execution time and memory usage).",
+      technologies: ["HTML", "CSS", "Python", "Flask", "Gemini API"],
+      highlights: [
+        "34+ Algorithms across 8 categories.",
+        "Real-time Performance Metrics",
+        "AI-Driven Explainable Performance",
+      ],
+      github: "https://github.com/Purva09Ratnaparkhi/Algorithm-battlefield",
+      demo: "https://huggingface.co/spaces/Purva09/algorithm-battlefield",
       published: true,
-      category: 'Software Development'
+      category: "Software Development",
     },
     {
-      name: 'CommIntell',
-      description: 'AI-powered YouTube comment analyzer that classifies comments as suggestive or non-suggestive and generates summaries of viewer feedback, improvements, content requests & audience preferences.',
-      technologies: ['Python', 'Scikit-learn', 'NLTK', 'Joblib', 'Flask'],
+      name: "CommIntell",
+      description:
+        "AI-powered YouTube comment analyzer that classifies comments as suggestive or non-suggestive and generates summaries of viewer feedback, improvements, content requests & audience preferences.",
+      technologies: ["Python", "Scikit-learn", "NLTK", "Joblib", "Flask"],
       highlights: [
-        'AI-Powered Suggestive Comment Detection',
-        'Viewer Feedback & Content Idea Extraction',
-        'Actionable Insights for Content Creators'
+        "AI-Powered Suggestive Comment Detection",
+        "Viewer Feedback & Content Idea Extraction",
+        "Actionable Insights for Content Creators",
       ],
-      github: 'https://github.com/AdvaitMhalungekar/CommIntel',
-      demo: '',
+      github: "https://github.com/AdvaitMhalungekar/CommIntel",
+      demo: "",
       published: false,
-      category: 'Machine Learning'
+      category: "Machine Learning",
     },
-    {
-      name: 'GramVaani',
-      description: 'GramVaani is a voice-first AI-powered web application designed to empower rural communities in India.',
-      technologies: ['Speech Processing', 'Python', "OpenCV", "Flask", "Hugging Face"],
-      highlights: [
-        'Voice Interface in regional Indian languages',
-        'Plant Disease Identification',
-        'Support Across: Agriculture, Healthcare, Weather, Government Schemes'
-      ],
-      github: 'https://github.com/AdvaitMhalungekar/GramVaani',
-      demo: '',
-      published: false,
-      category: 'Machine Learning'
-    }
   ];
 
-  const categories = ['All', 'Generative AI', 'Machine Learning', 'Software Development'];
+  const categories = [
+    "All",
+    "Generative AI",
+    "Machine Learning",
+    "Software Development",
+  ];
 
-  const filteredProjects = projects.filter(project => {
-    const matchesCategory = filter === 'All' || project.category === filter;
-    const matchesSearch = project.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+  const filteredProjects = projects.filter((project) => {
+    const matchesCategory = filter === "All" || project.category === filter;
+    const matchesSearch =
+      project.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
       project.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      project.technologies.some(tech => tech.toLowerCase().includes(searchQuery.toLowerCase()));
+      project.technologies.some((tech) =>
+        tech.toLowerCase().includes(searchQuery.toLowerCase()),
+      );
     return matchesCategory && matchesSearch;
   });
 
@@ -127,22 +169,25 @@ export default function Projects() {
       </div>
 
       {/* Filter and Search Bar */}
-      <div className="filter-wrapper" style={{
-        display: 'flex',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-        gap: '24px',
-        flexWrap: 'wrap',
-        marginBottom: '40px'
-      }}>
+      <div
+        className="filter-wrapper"
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          gap: "24px",
+          flexWrap: "wrap",
+          marginBottom: "40px",
+        }}
+      >
         {/* Category Tabs */}
-        <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
+        <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
           {categories.map((cat, idx) => (
             <button
               key={idx}
               onClick={() => setFilter(cat)}
-              className={`btn btn-sm ${filter === cat ? 'btn-primary' : 'btn-secondary'}`}
-              style={{ borderRadius: '20px' }}
+              className={`btn btn-sm ${filter === cat ? "btn-primary" : "btn-secondary"}`}
+              style={{ borderRadius: "20px" }}
             >
               {cat}
             </button>
@@ -150,14 +195,20 @@ export default function Projects() {
         </div>
 
         {/* Search input */}
-        <div style={{ position: 'relative', minWidth: '260px' }} className="search-container">
-          <Search size={18} style={{
-            position: 'absolute',
-            left: '12px',
-            top: '50%',
-            transform: 'translateY(-50%)',
-            color: 'var(--text-muted)'
-          }} />
+        <div
+          style={{ position: "relative", minWidth: "260px" }}
+          className="search-container"
+        >
+          <Search
+            size={18}
+            style={{
+              position: "absolute",
+              left: "12px",
+              top: "50%",
+              transform: "translateY(-50%)",
+              color: "var(--text-muted)",
+            }}
+          />
           <input
             type="text"
             placeholder="Search systems or tech..."
@@ -165,72 +216,124 @@ export default function Projects() {
             onChange={(e) => setSearchQuery(e.target.value)}
             className="form-control"
             style={{
-              paddingLeft: '38px',
-              paddingTop: '10px',
-              paddingBottom: '10px',
-              borderRadius: '20px',
-              fontSize: '0.9rem'
+              paddingLeft: "38px",
+              paddingTop: "10px",
+              paddingBottom: "10px",
+              borderRadius: "20px",
+              fontSize: "0.9rem",
             }}
           />
         </div>
       </div>
 
       {/* Projects Grid */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(360px, 1fr))', gap: '32px' }} className="projects-grid">
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, minmax(360px, 1fr))",
+          gap: "32px",
+        }}
+        className="projects-grid"
+      >
         {filteredProjects.map((project, index) => (
-          <div key={index} className="glass-panel project-card" style={{
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            height: '100%',
-            padding: '30px'
-          }}>
+          <div
+            key={index}
+            className="glass-panel project-card"
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "space-between",
+              height: "100%",
+              padding: "30px",
+            }}
+          >
             {/* Project Details */}
             <div>
               {/* Header: Title and Publication Badge */}
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '16px', gap: '12px' }}>
-                <h3 style={{ fontSize: '1.4rem', fontWeight: '700', lineHeight: '1.2' }}>{project.name}</h3>
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "flex-start",
+                  marginBottom: "16px",
+                  gap: "12px",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "1.4rem",
+                    fontWeight: "700",
+                    lineHeight: "1.2",
+                  }}
+                >
+                  {project.name}
+                </h3>
 
                 {project.published && (
-                  <span style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '6px',
-                    background: 'rgba(16, 185, 129, 0.12)',
-                    border: '1px solid rgba(16, 185, 129, 0.3)',
-                    color: 'var(--accent-teal)',
-                    borderRadius: '20px',
-                    padding: '4px 10px',
-                    fontSize: '0.75rem',
-                    fontFamily: 'var(--font-mono)',
-                    fontWeight: '600',
-                    whiteSpace: 'nowrap'
-                  }}>
+                  <span
+                    style={{
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "6px",
+                      background: "rgba(16, 185, 129, 0.12)",
+                      border: "1px solid rgba(16, 185, 129, 0.3)",
+                      color: "var(--accent-teal)",
+                      borderRadius: "20px",
+                      padding: "4px 10px",
+                      fontSize: "0.75rem",
+                      fontFamily: "var(--font-mono)",
+                      fontWeight: "600",
+                      whiteSpace: "nowrap",
+                    }}
+                  >
                     <BookOpen size={12} /> Published
                   </span>
                 )}
               </div>
 
               {/* Description */}
-              <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginBottom: '20px', lineHeight: '1.5' }}>
+              <p
+                style={{
+                  fontSize: "0.95rem",
+                  color: "var(--text-secondary)",
+                  marginBottom: "20px",
+                  lineHeight: "1.5",
+                }}
+              >
                 {project.description}
               </p>
 
               {/* Highlights */}
-              <div style={{ marginBottom: '24px' }}>
-                <h4 style={{
-                  fontSize: '0.85rem',
-                  fontFamily: 'var(--font-mono)',
-                  color: 'var(--text-muted)',
-                  textTransform: 'uppercase',
-                  letterSpacing: '0.5px',
-                  marginBottom: '10px'
-                }}>
+              <div style={{ marginBottom: "24px" }}>
+                <h4
+                  style={{
+                    fontSize: "0.85rem",
+                    fontFamily: "var(--font-mono)",
+                    color: "var(--text-muted)",
+                    textTransform: "uppercase",
+                    letterSpacing: "0.5px",
+                    marginBottom: "10px",
+                  }}
+                >
                   Key Implementations
                 </h4>
-                <ul style={{ paddingLeft: '16px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <ul
+                  style={{
+                    paddingLeft: "16px",
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "8px",
+                  }}
+                >
                   {project.highlights.map((highlight, hIdx) => (
-                    <li key={hIdx} style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', listStyleType: 'square' }}>
+                    <li
+                      key={hIdx}
+                      style={{
+                        fontSize: "0.88rem",
+                        color: "var(--text-secondary)",
+                        listStyleType: "square",
+                      }}
+                    >
                       {highlight}
                     </li>
                   ))}
@@ -241,30 +344,54 @@ export default function Projects() {
             {/* Footer: Technologies & Links */}
             <div>
               {/* Tech list */}
-              <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '24px' }}>
+              <div
+                style={{
+                  display: "flex",
+                  gap: "8px",
+                  flexWrap: "wrap",
+                  marginBottom: "24px",
+                }}
+              >
                 {project.technologies.map((tech, tIdx) => (
-                  <span key={tIdx} style={{
-                    background: 'rgba(255, 255, 255, 0.03)',
-                    border: '1px solid rgba(255, 255, 255, 0.05)',
-                    borderRadius: '4px',
-                    padding: '2px 8px',
-                    fontSize: '0.75rem',
-                    fontFamily: 'var(--font-mono)',
-                    color: 'var(--text-secondary)'
-                  }}>
+                  <span
+                    key={tIdx}
+                    style={{
+                      background: "rgba(255, 255, 255, 0.03)",
+                      border: "1px solid rgba(255, 255, 255, 0.05)",
+                      borderRadius: "4px",
+                      padding: "2px 8px",
+                      fontSize: "0.75rem",
+                      fontFamily: "var(--font-mono)",
+                      color: "var(--text-secondary)",
+                    }}
+                  >
                     {tech}
                   </span>
                 ))}
               </div>
 
               {/* Links */}
-              <div style={{ display: 'flex', gap: '16px', borderTop: '1px solid rgba(255,255,255,0.05)', paddingTop: '20px' }}>
+              <div
+                style={{
+                  display: "flex",
+                  gap: "16px",
+                  borderTop: "1px solid rgba(255,255,255,0.05)",
+                  paddingTop: "20px",
+                }}
+              >
                 <a
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="project-link"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.9rem', color: 'var(--text-secondary)', textDecoration: 'none' }}
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    fontSize: "0.9rem",
+                    color: "var(--text-secondary)",
+                    textDecoration: "none",
+                  }}
                 >
                   <Github size={16} /> Repository
                 </a>
@@ -275,7 +402,14 @@ export default function Projects() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="project-link demo-link"
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.9rem', color: 'var(--accent-cyan)', textDecoration: 'none' }}
+                    style={{
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "6px",
+                      fontSize: "0.9rem",
+                      color: "var(--accent-cyan)",
+                      textDecoration: "none",
+                    }}
                   >
                     <ExternalLink size={16} /> Live Space
                   </a>
