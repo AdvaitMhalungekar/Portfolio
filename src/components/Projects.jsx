@@ -85,7 +85,7 @@ export default function Projects() {
         "AST-based static analysis tooling",
         "Severity-routed structured critique output",
       ],
-      github: "https://github.com/AdvaitMhalungekar/CritiqueAII",
+      github: "https://github.com/AdvaitMhalungekar/CritiqueAI",
       demo: "https://huggingface.co/spaces/advait09/CritiqueAI",
       published: false,
       category: "Agentic AI",
