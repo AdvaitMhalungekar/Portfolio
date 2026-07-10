@@ -16,7 +16,8 @@ export default function Skills() {
         'Pinecone',
         'AstraDB',
         'Langflow',
-        'RAG'
+        'RAG',
+        'Evals'
       ]
     },
     {
@@ -133,8 +134,8 @@ export default function Skills() {
         {/* Selected skills grid */}
         <div className="skills-grid">
           {activeData.skills.map((skill, skillIdx) => (
-            <div 
-              key={skillIdx} 
+            <div
+              key={skillIdx}
               className="skill-card"
               style={{
                 background: 'rgba(10, 15, 30, 0.45)',

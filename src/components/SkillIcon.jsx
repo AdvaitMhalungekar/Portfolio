@@ -65,7 +65,10 @@ export default function SkillIcon({ name }) {
     'yolov3': 'Target',
     'speech processing': 'Volume2',
     'feature engineering': 'Activity',
-    'tesseract ocr': 'ScanFace'
+    'tesseract ocr': 'ScanFace',
+    'llm evaluation': 'ClipboardCheck',
+    'llm eval': 'ClipboardCheck',
+    'eval': 'ClipboardCheck'
   };
 
   // 1. Try Devicon first for full brand coloring

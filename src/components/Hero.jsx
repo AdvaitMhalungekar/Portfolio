@@ -39,10 +39,10 @@ const Linkedin = ({ size = 20, ...props }) => (
 
 export default function Hero() {
   const titles = [
-    "AI Engineer",
-    "Gen AI Developer",
-    "ML Developer",
-    "Software Dev.",
+    "an AI Engineer",
+    "a Gen AI Developer",
+    "a ML Developer",
+    "a Software Dev.",
   ];
 
   const [titleIndex, setTitleIndex] = useState(0);
@@ -162,7 +162,7 @@ export default function Hero() {
               color: "var(--text-secondary)",
             }}
           >
-            I am a{" "}
+            I am {" "}
             <span
               className="cursor-blink"
               style={{ color: "#fff", fontWeight: "700" }}

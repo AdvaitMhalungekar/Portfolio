@@ -4,8 +4,19 @@ import { Calendar, CheckCircle2 } from 'lucide-react';
 export default function Experience() {
   const experiences = [
     {
+      role: 'Agentic AI Intern',
+      company: 'AI Adventures LLP',
+      period: 'July 2026 – Present',
+      highlights: [
+        'Building production-grade AI agents using LLMs, RAG, tool calling, and memory systems.',
+        'Developing agentic workflows with Python, vector databases, and modern AI frameworks.',
+        'Designing prompt engineering and evaluation pipelines for reliable AI applications.'
+      ],
+      type: 'internship'
+    },
+    {
       role: 'Freelance AI Developer',
-      company: 'AI Adventures',
+      company: 'AI Adventures LLP',
       period: 'January 2026 – April 2026',
       highlights: [
         'Worked on an AI-powered mock interview platform.',
