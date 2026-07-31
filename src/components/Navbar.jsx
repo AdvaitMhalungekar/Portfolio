@@ -1,21 +1,21 @@
-import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowUpRight, FileText } from 'lucide-react';
-import logoWhite from '../assets/logo_white.png';
+import React, { useState, useEffect } from "react";
+import { Menu, X, ArrowUpRight, FileText } from "lucide-react";
+import logoWhite from "../assets/logo_white.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState('home');
+  const [activeSection, setActiveSection] = useState("home");
 
   const navItems = [
-    { label: 'About', id: 'about' },
-    { label: 'Skills', id: 'skills' },
-    { label: 'Projects', id: 'projects' },
-    { label: 'Experience', id: 'experience' },
+    { label: "About", id: "about" },
+    { label: "Skills", id: "skills" },
+    { label: "Projects", id: "projects" },
+    { label: "Experience", id: "experience" },
     // { label: 'Education', id: 'education' },
-    { label: 'Achievements', id: 'achievements' },
-    { label: 'Publications', id: 'publications' },
-    { label: 'Contact', id: 'contact' },
+    { label: "Achievements", id: "achievements" },
+    { label: "Publications", id: "publications" },
+    { label: "Contact", id: "contact" },
   ];
 
   useEffect(() => {
@@ -40,8 +40,8 @@ export default function Navbar() {
       }
     };
 
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const handleNavClick = (id) => {
@@ -56,27 +56,32 @@ export default function Navbar() {
 
       window.scrollTo({
         top: offsetPosition,
-        behavior: 'smooth'
+        behavior: "smooth",
       });
     }
   };
 
   return (
     <>
-      <nav className={`navbar-container ${isScrolled ? 'scrolled' : ''}`}>
+      <nav className={`navbar-container ${isScrolled ? "scrolled" : ""}`}>
         {/* Logo */}
         <div
-          onClick={() => handleNavClick('home')}
-          style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px' }}
+          onClick={() => handleNavClick("home")}
+          style={{
+            cursor: "pointer",
+            display: "flex",
+            alignItems: "center",
+            gap: "8px",
+          }}
         >
           <img
             src={logoWhite}
             alt="Advait Logo"
             style={{
-              width: '30px',
-              height: '30px',
-              objectFit: 'contain',
-              paddingRight: '10px',
+              width: "30px",
+              height: "30px",
+              objectFit: "contain",
+              paddingRight: "10px",
               // borderRadius: '8px',
               // boxShadow: '0 0 15px rgba(6, 182, 212, 0.4)',
             }}
@@ -88,12 +93,14 @@ export default function Navbar() {
             background: 'var(--accent-cyan)',
             boxShadow: '0 0 10px var(--accent-cyan)',
           }} /> */}
-          <span style={{
-            fontFamily: 'var(--font-mono)',
-            fontWeight: '700',
-            letterSpacing: '1px',
-            fontSize: '1.1rem'
-          }}>
+          <span
+            style={{
+              fontFamily: "var(--font-mono)",
+              fontWeight: "700",
+              letterSpacing: "1px",
+              fontSize: "1.1rem",
+            }}
+          >
             ADVAIT.M
           </span>
         </div>
@@ -104,7 +111,7 @@ export default function Navbar() {
             <span
               key={item.id}
               onClick={() => handleNavClick(item.id)}
-              className={`nav-link ${activeSection === item.id ? 'active' : ''}`}
+              className={`nav-link ${activeSection === item.id ? "active" : ""}`}
             >
               {item.label}
             </span>
@@ -113,18 +120,24 @@ export default function Navbar() {
 
         {/* Resume CTA */}
         <a
-          href="https://drive.google.com/file/d/1IgReK-DNN9IGC00sz9mk43OuPnQy_ICJ/view?usp=sharing"
+          href="https://drive.google.com/file/d/1tFPAEaDc1AQ47ZjROQT3KQoGMsFEpyME/view?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
           className="btn btn-secondary btn-sm"
-          style={{ display: 'flex', alignItems: 'center', gap: '6px', borderRadius: '20px', textDecoration: 'none' }}
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "6px",
+            borderRadius: "20px",
+            textDecoration: "none",
+          }}
         >
           Resume <FileText size={14} />
         </a>
 
         {/* Mobile menu toggle */}
         <div
-          style={{ display: 'none', cursor: 'pointer' }}
+          style={{ display: "none", cursor: "pointer" }}
           className="mobile-toggle"
           onClick={() => setIsOpen(!isOpen)}
         >
@@ -134,33 +147,38 @@ export default function Navbar() {
 
       {/* Mobile Menu Panel */}
       {isOpen && (
-        <div style={{
-          position: 'fixed',
-          top: '90px',
-          left: '20px',
-          width: 'calc(100% - 40px)',
-          background: 'rgba(9, 13, 26, 0.95)',
-          backdropFilter: 'blur(20px)',
-          border: '1px solid rgba(255, 255, 255, 0.1)',
-          borderRadius: '16px',
-          padding: '24px',
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '16px',
-          zIndex: '99',
-          boxShadow: '0 20px 40px rgba(0, 0, 0, 0.8)',
-        }}>
+        <div
+          style={{
+            position: "fixed",
+            top: "90px",
+            left: "20px",
+            width: "calc(100% - 40px)",
+            background: "rgba(9, 13, 26, 0.95)",
+            backdropFilter: "blur(20px)",
+            border: "1px solid rgba(255, 255, 255, 0.1)",
+            borderRadius: "16px",
+            padding: "24px",
+            display: "flex",
+            flexDirection: "column",
+            gap: "16px",
+            zIndex: "99",
+            boxShadow: "0 20px 40px rgba(0, 0, 0, 0.8)",
+          }}
+        >
           {navItems.map((item) => (
             <span
               key={item.id}
               onClick={() => handleNavClick(item.id)}
               style={{
-                fontSize: '1.1rem',
-                fontWeight: '600',
-                padding: '8px 0',
-                borderBottom: '1px solid rgba(255, 255, 255, 0.05)',
-                color: activeSection === item.id ? 'var(--accent-cyan)' : 'var(--text-secondary)',
-                cursor: 'pointer'
+                fontSize: "1.1rem",
+                fontWeight: "600",
+                padding: "8px 0",
+                borderBottom: "1px solid rgba(255, 255, 255, 0.05)",
+                color:
+                  activeSection === item.id
+                    ? "var(--accent-cyan)"
+                    : "var(--text-secondary)",
+                cursor: "pointer",
               }}
             >
               {item.label}

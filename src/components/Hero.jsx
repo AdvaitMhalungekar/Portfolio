@@ -162,7 +162,7 @@ export default function Hero() {
               color: "var(--text-secondary)",
             }}
           >
-            I am {" "}
+            I am{" "}
             <span
               className="cursor-blink"
               style={{ color: "#fff", fontWeight: "700" }}
@@ -199,7 +199,7 @@ export default function Hero() {
               View AI Systems <ArrowRight size={18} />
             </button>
             <a
-              href="https://drive.google.com/file/d/1IgReK-DNN9IGC00sz9mk43OuPnQy_ICJ/view?usp=sharing"
+              href="https://drive.google.com/file/d/1tFPAEaDc1AQ47ZjROQT3KQoGMsFEpyME/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-secondary"
